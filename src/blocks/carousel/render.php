@@ -45,6 +45,10 @@ if ('inside' === $arrow_position) {
 if ($show_scrollbar) {
   $modifier_classes[] = 'theatrum-scrollbar-visible';
 }
+$vertical_alignment = $attributes['verticalAlignment'] ?? '';
+if (in_array($vertical_alignment, array('top', 'center', 'bottom'), true)) {
+  $modifier_classes[] = 'theatrum-valign-' . $vertical_alignment;
+}
 
 // ct-scrollbar consumes the chance-ollie theme's scrollbar mixin (W-02) at runtime via its
 // already-compiled CSS class — only needed once the scrollbar is actually visible.

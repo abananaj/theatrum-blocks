@@ -84,6 +84,19 @@
 		}
 	}
 
+	// Vertical alignment toolbar (default stretch = equal-height cards, content from the top).
+	&.theatrum-valign-top .theatrum-carousel-content {
+		align-items: start;
+	}
+
+	&.theatrum-valign-center .theatrum-carousel-content {
+		align-items: center;
+	}
+
+	&.theatrum-valign-bottom .theatrum-carousel-content {
+		align-items: end;
+	}
+
 	&.theatrum-scrollbar-visible .theatrum-carousel-content {
 		// Un-hiding plus color come from the ct-scrollbar class (render.php/edit.js), which consumes
 		// the chance-ollie theme's scrollbar mixin (W-02) via its compiled CSS. scrollbar-width and

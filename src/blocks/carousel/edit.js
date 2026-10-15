@@ -7,6 +7,8 @@ import {
 	useInnerBlocksProps,
 	InspectorControls,
 	InnerBlocks,
+	BlockControls,
+	BlockVerticalAlignmentToolbar,
 } from '@wordpress/block-editor';
 import { Fragment } from '@wordpress/element';
 import {
@@ -42,12 +44,14 @@ export default function Edit( { attributes, setAttributes } ) {
 		gapUnit,
 		arrowPosition,
 		showScrollbar,
+		verticalAlignment,
 	} = attributes;
 	const blockProps = useBlockProps( {
 		className: classnames( {
 			'theatrum-arrows-inside': arrowPosition === 'inside',
 			'theatrum-arrows-hidden': arrowPosition === 'hidden',
 			'theatrum-scrollbar-visible': showScrollbar,
+			[ `theatrum-valign-${ verticalAlignment }` ]: verticalAlignment,
 		} ),
 		style: getArrowStyleVars( attributes, { prefix: 'ct-arrow' } ),
 	} );
@@ -82,6 +86,14 @@ export default function Edit( { attributes, setAttributes } ) {
 
 	return (
 		<Fragment>
+			<BlockControls group="block">
+				<BlockVerticalAlignmentToolbar
+					value={ verticalAlignment }
+					onChange={ ( value ) =>
+						setAttributes( { verticalAlignment: value || '' } )
+					}
+				/>
+			</BlockControls>
 			<InspectorControls>
 				<PanelBody
 					title={ __( 'Carousel Settings', 'theatrum-blocks' ) }

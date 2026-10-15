@@ -71,6 +71,11 @@
 			"type": "boolean",
 			"default": false
 		},
+		"verticalAlignment": {
+			"type": "string",
+			"default": "",
+			"enum": ["", "top", "center", "bottom"]
+		},
 		"arrowBackground": {
 			"type": "boolean",
 			"default": true

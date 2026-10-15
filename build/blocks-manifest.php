@@ -453,6 +453,16 @@ return array(
 				'type' => 'boolean',
 				'default' => false
 			),
+			'verticalAlignment' => array(
+				'type' => 'string',
+				'default' => '',
+				'enum' => array(
+					'',
+					'top',
+					'center',
+					'bottom'
+				)
+			),
 			'arrowBackground' => array(
 				'type' => 'boolean',
 				'default' => true

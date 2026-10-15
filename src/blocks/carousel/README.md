@@ -21,6 +21,12 @@ A responsive carousel block for displaying cards in a horizontally scrollable li
 - **Default**: "Headline"
 - **Description**: The title displayed above the carousel
 
+#### verticalAlignment
+
+- **Type**: string (`""`, `"top"`, `"center"`, `"bottom"`)
+- **Default**: `""` (cards stretch to equal height, content from the top)
+- **Description**: Block-toolbar control (like Columns) that aligns cards of different heights within the row; adds `theatrum-valign-{value}`, which sets `align-items` on the track
+
 ### `theatrum/carousel-item`
 
 No attributes — content is entirely InnerBlocks.
