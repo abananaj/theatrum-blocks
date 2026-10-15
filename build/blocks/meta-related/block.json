@@ -16,6 +16,9 @@
   "icon": "admin-links",
   "supports": {
     "html": false,
+    "interactivity": {
+      "clientNavigation": true
+    },
     "align": true,
     "reusable": true,
     "anchor": true,

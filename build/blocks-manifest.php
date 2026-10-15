@@ -27,6 +27,9 @@ return array(
 			'theatrum/blockquote-source'
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => array(
 				'wide',
@@ -537,6 +540,9 @@ return array(
 			'theatrum/hoverOnly' => 'hoverOnly'
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'reusable' => true,
@@ -784,6 +790,9 @@ return array(
 		'icon' => 'button',
 		'description' => 'Display a button/link from a URL meta field',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -861,6 +870,9 @@ return array(
 		'category' => 'metablock',
 		'description' => 'Display date meta fields with configurable formatting',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -1019,6 +1031,9 @@ return array(
 		'description' => 'Display a value from post metadata by entering a key',
 		'icon' => 'admin-generic',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'reusable' => true,
@@ -1203,6 +1218,9 @@ return array(
 		'description' => 'Display a gallery of images from a post meta or ACF gallery field with core gallery styling and features',
 		'icon' => 'format-gallery',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -1357,6 +1375,9 @@ return array(
 		'description' => 'Display an image from a post meta or ACF image field by entering a key',
 		'icon' => 'format-image',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => array(
 				'left',
@@ -1452,6 +1473,9 @@ return array(
 		'icon' => 'admin-links',
 		'supports' => array(
 			'html' => false,
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'align' => true,
 			'reusable' => true,
 			'anchor' => true,
@@ -1534,6 +1558,9 @@ return array(
 		'icon' => 'update',
 		'description' => 'Display ACF repeater field rows with configurable subfield display',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -1631,6 +1658,9 @@ return array(
 		'icon' => 'clock',
 		'description' => 'Display time meta fields with configurable formatting',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -1798,6 +1828,9 @@ return array(
 		'description' => 'Display the next 5 upcoming performances from the ACF performances repeater field.',
 		'icon' => 'calendar-alt',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'anchor' => true,
 			'className' => true,
@@ -2182,6 +2215,9 @@ return array(
 		'textdomain' => 'theatrum-blocks',
 		'editorScript' => 'file:./index.js',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'inserter' => false
 		)
 	),
@@ -2194,6 +2230,9 @@ return array(
 		'description' => 'Display values from WordPress options table. The Staff Member/Board Member variations are deprecated — use the generic block for new content.',
 		'icon' => 'admin-settings',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'reusable' => true,
@@ -2783,6 +2822,9 @@ return array(
 		'icon' => 'tag',
 		'description' => 'Display metadata for a selected taxonomy term. The Season Producer variation is deprecated — use the generic block for new content.',
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -2930,6 +2972,9 @@ return array(
 			'meta'
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'align' => true,
 			'anchor' => true,
@@ -2979,6 +3024,9 @@ return array(
 			)
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'reusable' => false,
 			'anchor' => true,
@@ -3017,6 +3065,9 @@ return array(
 			)
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'reusable' => false,
 			'anchor' => true,
@@ -3109,6 +3160,9 @@ return array(
 			'theatrum/hoverOnly'
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'html' => false,
 			'reusable' => false,
 			'className' => true,
@@ -3609,6 +3663,9 @@ return array(
 			'core/icon'
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'anchor' => true,
 			'allowedBlocks' => true,
 			'className' => true,
@@ -3707,6 +3764,9 @@ return array(
 			'theatrum/table-row'
 		),
 		'supports' => array(
+			'interactivity' => array(
+				'clientNavigation' => true
+			),
 			'anchor' => true,
 			'align' => array(
 				'wide',
@@ -4134,6 +4194,12 @@ return array(
 		'allowedBlocks' => array(
 			'theatrum/tab-heading',
 			'theatrum/tab-content'
+		),
+		'attributes' => array(
+			'hideIfNoResults' => array(
+				'type' => 'boolean',
+				'default' => false
+			)
 		),
 		'supports' => array(
 			'html' => false,

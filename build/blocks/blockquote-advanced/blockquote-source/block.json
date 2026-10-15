@@ -20,6 +20,9 @@
     }
   },
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "reusable": false,
     "anchor": true,

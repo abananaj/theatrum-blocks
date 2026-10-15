@@ -28,6 +28,8 @@ require_once __DIR__ . '/inc/table-scroll-wrapper.php';
 require_once __DIR__ . '/inc/list-thumbnail-svg.php';
 require_once __DIR__ . '/inc/list-icons-svg.php';
 require_once __DIR__ . '/inc/accordion-icon-svg.php';
+require_once __DIR__ . '/inc/tabs-visibility.php';
+require_once __DIR__ . '/inc/featured-image-focal-point.php';
 
 /**
  * Load the plugin text domain so the PHP-side __() strings are translatable.
@@ -400,6 +402,50 @@ function theatrum_enqueue_block_color_script() {
 	);
 }
 add_action('enqueue_block_editor_assets', 'theatrum_enqueue_block_color_script');
+
+/**
+ * Enqueues the Featured Image focal-point control (src/featured-image-focal-point/index.js). Server side: inc/featured-image-focal-point.php.
+ */
+function theatrum_enqueue_featured_image_focal_point_script() {
+	$asset_file = __DIR__ . '/build/featured-image-focal-point.asset.php';
+
+	if ( ! file_exists($asset_file)) {
+		return;
+	}
+
+	$asset = require $asset_file;
+
+	wp_enqueue_script(
+		'theatrum-featured-image-focal-point',
+		plugins_url('build/featured-image-focal-point.js', __FILE__),
+		$asset['dependencies'],
+		$asset['version'],
+		true
+	);
+}
+add_action('enqueue_block_editor_assets', 'theatrum_enqueue_featured_image_focal_point_script');
+
+/**
+ * Ties the focal-point stylesheet to core/post-featured-image, so it loads on the front end only where a Featured Image renders, and in the editor canvas.
+ */
+function theatrum_enqueue_featured_image_focal_point_style() {
+	$style_path = __DIR__ . '/build/style-featured-image-focal-point.css';
+
+	if ( ! file_exists($style_path)) {
+		return;
+	}
+
+	wp_enqueue_block_style(
+		'core/post-featured-image',
+		array(
+			'handle' => 'theatrum-featured-image-focal-point',
+			'src'    => plugins_url('build/style-featured-image-focal-point.css', __FILE__),
+			'path'   => $style_path,
+			'ver'    => (string) filemtime($style_path),
+		)
+	);
+}
+add_action('init', 'theatrum_enqueue_featured_image_focal_point_style');
 
 /**
  * Enqueues the rich-text-formats script that registers custom RichText toolbar formats (e.g. Small) alongside core bold/italic/etc.

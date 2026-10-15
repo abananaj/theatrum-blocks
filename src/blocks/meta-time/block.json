@@ -7,6 +7,9 @@
 	"icon": "clock",
 	"description": "Display time meta fields with configurable formatting",
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"html": false,
 		"align": true,
 		"anchor": true,

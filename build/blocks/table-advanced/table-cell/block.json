@@ -50,6 +50,9 @@
     "core/icon"
   ],
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "anchor": true,
     "allowedBlocks": true,
     "className": true,

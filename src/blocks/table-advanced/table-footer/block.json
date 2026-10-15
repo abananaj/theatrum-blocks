@@ -23,6 +23,9 @@
 	"parent": ["theatrum/table-advanced"],
 	"allowedBlocks": ["theatrum/table-row"],
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"anchor": true,
 		"align": ["wide", "full", "left", "center", "right"],
 		"alignWide": true,

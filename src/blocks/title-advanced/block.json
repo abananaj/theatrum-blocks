@@ -9,6 +9,9 @@
 	"description": "A heading group: the post title as an H1, plus meta-bound subtitle and pretitle lines.",
 	"keywords": ["title", "subtitle", "pretitle", "heading", "heading group", "meta"],
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"html": false,
 		"align": true,
 		"anchor": true,

@@ -7,6 +7,9 @@
 	"description": "Display the next 5 upcoming performances from the ACF performances repeater field.",
 	"icon": "calendar-alt",
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"html": false,
 		"anchor": true,
 		"className": true,

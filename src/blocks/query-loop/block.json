@@ -10,6 +10,9 @@
 	"textdomain": "theatrum-blocks",
 	"editorScript": "file:./index.js",
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"inserter": false
 	}
 }

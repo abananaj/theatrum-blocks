@@ -16,6 +16,9 @@
 	},
 	"allowedBlocks": ["theatrum/blockquote-text", "theatrum/blockquote-source"],
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"html": false,
 		"align": ["wide", "full"],
 		"anchor": true,

@@ -7,11 +7,14 @@ import clsx from 'clsx';
  * WordPress dependencies
  */
 import {
+	InspectorControls,
 	useBlockProps,
 	useInnerBlocksProps,
 	store as blockEditorStore,
 } from '@wordpress/block-editor';
+import { PanelBody, ToggleControl } from '@wordpress/components';
 import { useSelect } from '@wordpress/data';
+import { __ } from '@wordpress/i18n';
 
 const TEMPLATE = [ [ 'theatrum/tab-heading' ], [ 'theatrum/tab-content' ] ];
 
@@ -43,7 +46,13 @@ function useIsActiveTab( clientId, isSelected ) {
 	);
 }
 
-export default function Edit( { clientId, isSelected } ) {
+export default function Edit( {
+	attributes,
+	setAttributes,
+	clientId,
+	isSelected,
+} ) {
+	const { hideIfNoResults } = attributes;
 	const isActive = useIsActiveTab( clientId, isSelected );
 
 	const blockProps = useBlockProps( {
@@ -54,5 +63,28 @@ export default function Edit( { clientId, isSelected } ) {
 		templateLock: 'all',
 	} );
 
-	return <div { ...innerBlocksProps } />;
+	return (
+		<>
+			<InspectorControls>
+				<PanelBody title={ __( 'Visibility', 'theatrum-blocks' ) }>
+					<ToggleControl
+						__nextHasNoMarginBottom
+						label={ __(
+							'Hide when its Query Loop has no results',
+							'theatrum-blocks'
+						) }
+						help={ __(
+							'Hidden on the site when the Query Loop finds nothing and its "No results" area is just a one-line message. Always shown in the editor.',
+							'theatrum-blocks'
+						) }
+						checked={ !! hideIfNoResults }
+						onChange={ ( value ) =>
+							setAttributes( { hideIfNoResults: value } )
+						}
+					/>
+				</PanelBody>
+			</InspectorControls>
+			<div { ...innerBlocksProps } />
+		</>
+	);
 }

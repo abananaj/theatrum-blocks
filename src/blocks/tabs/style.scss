@@ -113,6 +113,19 @@ $ct-tabs-breakpoint: $break-medium; // WordPress medium (782px), same as core bl
 		}
 	}
 
+	// Only one tab rendered (inc/tabs-visibility.php): drop its header and keep its panel open, even if a JS-added row (production Details) gets activated.
+	&.is-single-tab:not(.is-editor) > .ct-tab:first-child {
+
+		> .ct-tab__header {
+			display: none;
+		}
+
+		> .ct-tab__panel {
+			display: block;
+			border-top: 0;
+		}
+	}
+
 	// No-JS / pre-hydration fallback: keep first tab's panel open until view.js adds `.is-ready`.
 	// Excludes `.is-editor` (view.js never runs there) so it doesn't fight editor.scss's is-active rule on specificity.
 	&:not(.is-ready):not(.is-editor) .ct-tab:first-child .ct-tab__panel {

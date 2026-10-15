@@ -7,6 +7,9 @@
 	"icon": "button",
 	"description": "Display a button/link from a URL meta field",
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"html": false,
 		"align": true,
 		"anchor": true,

@@ -9,6 +9,12 @@
 	"textdomain": "theatrum-blocks",
 	"parent": ["theatrum/tabs"],
 	"allowedBlocks": ["theatrum/tab-heading", "theatrum/tab-content"],
+	"attributes": {
+		"hideIfNoResults": {
+			"type": "boolean",
+			"default": false
+		}
+	},
 	"supports": {
 		"html": false,
 		"reusable": false,

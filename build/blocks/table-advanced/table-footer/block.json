@@ -29,6 +29,9 @@
     "theatrum/table-row"
   ],
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "anchor": true,
     "align": [
       "wide",

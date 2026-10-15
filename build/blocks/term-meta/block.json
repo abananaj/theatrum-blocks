@@ -7,6 +7,9 @@
   "icon": "tag",
   "description": "Display metadata for a selected taxonomy term. The Season Producer variation is deprecated — use the generic block for new content.",
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "align": true,
     "anchor": true,

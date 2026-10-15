@@ -24,6 +24,9 @@
     "theatrum/blockquote-source"
   ],
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "align": [
       "wide",

@@ -7,6 +7,9 @@
 	"description": "Display values from WordPress options table. The Staff Member/Board Member variations are deprecated — use the generic block for new content.",
 	"icon": "admin-settings",
 	"supports": {
+		"interactivity": {
+			"clientNavigation": true
+		},
 		"html": false,
 		"align": true,
 		"reusable": true,

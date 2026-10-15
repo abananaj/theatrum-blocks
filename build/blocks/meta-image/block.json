@@ -7,6 +7,9 @@
   "description": "Display an image from a post meta or ACF image field by entering a key",
   "icon": "format-image",
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "align": [
       "left",

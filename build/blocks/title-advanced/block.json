@@ -16,6 +16,9 @@
     "meta"
   ],
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "align": true,
     "anchor": true,

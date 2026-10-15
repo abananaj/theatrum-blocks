@@ -24,6 +24,9 @@
     "theatrum/hoverOnly"
   ],
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "reusable": false,
     "className": true,

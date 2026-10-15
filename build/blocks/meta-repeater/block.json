@@ -7,6 +7,9 @@
   "icon": "update",
   "description": "Display ACF repeater field rows with configurable subfield display",
   "supports": {
+    "interactivity": {
+      "clientNavigation": true
+    },
     "html": false,
     "align": true,
     "anchor": true,

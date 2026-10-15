@@ -9,6 +9,10 @@ const extraEntries = {
 		__dirname,
 		'src/accordion-icon/view.js'
 	),
+	'featured-image-focal-point': path.resolve(
+		__dirname,
+		'src/featured-image-focal-point/index.js'
+	),
 	'meta-variations': path.resolve( __dirname, 'src/meta-variations.js' ),
 	'style-book': path.resolve( __dirname, 'src/style-book.js' ),
 	'block-color': path.resolve( __dirname, 'src/block-color.js' ),
