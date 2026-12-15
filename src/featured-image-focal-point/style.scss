@@ -1,4 +1,0 @@
-// Featured Image focal point: the --ct-focal-point var set on the <figure> (see index.js) positions the cropped <img>. Scoped to the marker class so an image without a focal point keeps whatever object-position it had.
-.wp-block-post-featured-image.has-ct-focal-point img {
-	object-position: var(--ct-focal-point);
-}
